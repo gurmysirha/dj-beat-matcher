@@ -1,0 +1,7 @@
+name = "dj-token-proxy"
+main = "src/worker.ts"
+compatibility_date = "2026-05-01"
+
+# Secrets (do NOT put these here — set them with `wrangler secret put`):
+#   wrangler secret put SPOTIFY_CLIENT_ID
+#   wrangler secret put SPOTIFY_CLIENT_SECRET
